@@ -1,0 +1,69 @@
+# --- 操作系统文件 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.swp
+*.swo
+*~
+
+# --- 开发工具 / IDE ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.user
+*.userprefs
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Java / Kotlin ---
+*.class
+*.jar
+*.war
+target/
+build/
+.gradle/
+.idea/
+*.iml
+
+# --- Rust ---
+target/
+Cargo.lock
+
+# --- 编译产出 ---
+dist/
+build/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# --- 环境变量 / 密钥 ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# --- 日志 ---
+*.log
+
+# --- Claude Code 本地配置（个人工具，不应提交） ---
+.claude/settings.local.json
